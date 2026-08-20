@@ -1,0 +1,1052 @@
+<!DOCTYPE html>
+<html lang="en" class="dark scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  
+  <!-- SEO & Open Graph Meta Tags -->
+  <title>Wintech Technologies | CCTV, Networking & Precision Fabrication in Kukatpally, Hyderabad</title>
+  <meta name="description" content="Engineer-led security surveillance, FTTH networking, biometric systems, 3D printing, and architectural spiral staircase fabrication based in Kukatpally, Hyderabad." />
+  <meta name="keywords" content="CCTV installation Hyderabad, networking company Kukatpally, biometric access control Hyderabad, FTTH infrastructure Telangana, 3D printing service Hyderabad, spiral staircase fabrication Hyderabad, Wintech Technologies" />
+  <meta property="og:title" content="Wintech Technologies — Security Systems & Fabrication Engineered On-Site" />
+  <meta property="og:description" content="Hyderabad's premier engineer-led technology & fabrication specialists. CCTV, FTTH Networks, Biometrics, and Precision Fabrication." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://wintechtechnologies.in" />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1200&q=80" />
+
+  <!-- Google Fonts: Space Grotesk & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              bg: '#0B1220',
+              card: '#111A2E',
+              border: '#1E293B',
+              primary: '#2563EB',
+              accent: '#38BDF8',
+              light: '#F7F9FC',
+            }
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Space Grotesk', 'sans-serif'],
+          },
+          animation: {
+            'marquee': 'marquee 25s linear infinite',
+            'ping-slow': 'ping 2s cubic-bezier(0, 0, 0.2, 1) infinite',
+            'beam': 'beam 4s ease-in-out infinite',
+          },
+          keyframes: {
+            marquee: {
+              '0%': { transform: 'translateX(0%)' },
+              '100%': { transform: 'translateX(-50%)' },
+            },
+            beam: {
+              '0%, 100%': { opacity: 0.3, transform: 'rotate(0deg)' },
+              '50%': { opacity: 1, transform: 'rotate(180deg)' },
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- React & React DOM Babel CDN -->
+  <script crossorigin src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
+  <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
+  <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+
+  <!-- Framer Motion -->
+  <script src="https://unpkg.com/framer-motion@10.16.4/dist/framer-motion.js"></script>
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- Lenis Smooth Scroll -->
+  <script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.29/bundled/lenis.min.js"></script>
+
+  <!-- JSON-LD Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ElectronicsStore",
+    "name": "Wintech Technologies",
+    "image": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1200&q=80",
+    "@id": "https://wintechtechnologies.in",
+    "url": "https://wintechtechnologies.in",
+    "telephone": "+918142230678",
+    "priceRange": "₹₹",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Kukatpally Industrial Estate",
+      "addressLocality": "Hyderabad",
+      "addressRegion": "Telangana",
+      "postalCode": "500072",
+      "addressCountry": "IN"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 17.4933,
+      "longitude": 78.4026
+    },
+    "openingHoursSpecification": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "19:00"
+    },
+    "sameAs": [
+      "https://www.instagram.com/wintechtechnologiespvtltd"
+    ]
+  }
+  </script>
+
+  <style>
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #0B1220;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #1E293B;
+      border-radius: 4px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #2563EB;
+    }
+    
+    /* Noise Texture Overlay */
+    .bg-noise {
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.03'/%3E%3C/svg%3E");
+    }
+
+    /* Animated Tracing Beam Border */
+    .beam-card {
+      position: relative;
+      background: #111A2E;
+      border-radius: 0.75rem;
+      overflow: hidden;
+    }
+    .beam-card::before {
+      content: '';
+      position: absolute;
+      top: -50%;
+      left: -50%;
+      width: 200%;
+      height: 200%;
+      background: conic-gradient(transparent, transparent, transparent, #38BDF8);
+      animation: rotateBeam 6s linear infinite;
+      opacity: 0;
+      transition: opacity 0.3s ease;
+    }
+    .beam-card:hover::before {
+      opacity: 1;
+    }
+    .beam-card-inner {
+      position: relative;
+      margin: 1px;
+      background: #111A2E;
+      border-radius: 0.73rem;
+      z-index: 10;
+      height: calc(100% - 2px);
+    }
+    @keyframes rotateBeam {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+  </style>
+</head>
+
+<body class="bg-brand-bg text-brand-light font-sans antialiased selection:bg-brand-primary selection:text-white relative overflow-x-hidden">
+  
+  <!-- Noise Overlay -->
+  <div class="fixed inset-0 bg-noise pointer-events-none z-50"></div>
+
+  <!-- React Root -->
+  <div id="root"></div>
+
+  <script type="text/babel">
+    const { useState, useEffect, useRef } = React;
+    const { motion, AnimatePresence, useScroll, useTransform } = window.Motion;
+
+    // --- HELPER DATA & UTILS ---
+    const PHONE_NUMBER = "918142230678";
+    const INSTAGRAM_URL = "https://www.instagram.com/wintechtechnologiespvtltd";
+
+    const createWhatsAppLink = (text) => {
+      return `https://wa.me/${PHONE_NUMBER}?text=${encodeURIComponent(text)}`;
+    };
+
+    // Services Data
+    const services = [
+      {
+        id: "01",
+        title: "CCTV Surveillance Installation",
+        desc: "End-to-end IP & Analog camera setups, NVR/DVR configuration, remote smartphone viewing with zero latency. Authorized Hikvision & CP Plus specialists.",
+        tags: ["IP Cameras", "NVR/DVR", "Hikvision", "Remote View"],
+        icon: "video",
+        colSpan: "col-span-1 md:col-span-2 lg:col-span-2"
+      },
+      {
+        id: "02",
+        title: "Networking & Firewall Setup",
+        desc: "Enterprise rack deployments, managed switch setups, structural cabling, and secure hardware firewall integration.",
+        tags: ["Rack Layouts", "Managed Switches", "Firewalls"],
+        icon: "network",
+        colSpan: "col-span-1 md:col-span-1 lg:col-span-1"
+      },
+      {
+        id: "03",
+        title: "Biometric Access Control",
+        desc: "Fingerprint, facial recognition, and RFID attendance management systems with automated payroll software sync.",
+        tags: ["Biometric", "RFID Pass", "Attendance Sync"],
+        icon: "fingerprint",
+        colSpan: "col-span-1 md:col-span-1 lg:col-span-1"
+      },
+      {
+        id: "04",
+        title: "FTTH Fiber Infrastructure",
+        desc: "Fiber-to-the-home splicing, OTDR testing, optical node routing, and high-density residential ISP backbones.",
+        tags: ["Fiber Splicing", "OTDR Testing", "Optical Nodes"],
+        icon: "activity",
+        colSpan: "col-span-1 md:col-span-2 lg:col-span-2"
+      },
+      {
+        id: "05",
+        title: "3D Printing & Die Modelling",
+        desc: "Rapid mechanical prototyping, industrial CAD die designs, and SLA/FDM precision resin printing.",
+        tags: ["CAD Prototyping", "SLA/FDM", "Industrial Dies"],
+        icon: "box",
+        colSpan: "col-span-1 md:col-span-1 lg:col-span-1"
+      },
+      {
+        id: "06",
+        title: "Spiral & Architectural Fabrication",
+        desc: "Custom structural steel fabrication, heavy-duty spiral staircases, and specialized architectural metalwork.",
+        tags: ["Spiral Stairs", "Structural Steel", "Custom Welding"],
+        icon: "hammer",
+        colSpan: "col-span-1 md:col-span-1 lg:col-span-1"
+      },
+      {
+        id: "07",
+        title: "Auto Calling & Ad Marketing Systems",
+        desc: "Automated PBX outbound dialers, WhatsApp API automation, and target lead-generation infrastructure.",
+        tags: ["Auto Dialer", "WhatsApp API", "Voice Broadcast"],
+        icon: "phone-call",
+        colSpan: "col-span-1 md:col-span-1 lg:col-span-1"
+      }
+    ];
+
+    // Fabrication Spotlight Items
+    const fabricationItems = [
+      {
+        title: "3D Rapid Prototyping",
+        category: "Precision Engineering",
+        image: "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=800&q=80",
+        desc: "High-accuracy CAD to resin printing for complex industrial parts and custom housings."
+      },
+      {
+        title: "Industrial Die Modelling",
+        category: "Tooling & Manufacturing",
+        image: "https://images.unsplash.com/photo-1581092335397-9583fe92d232?auto=format&fit=crop&w=800&q=80",
+        desc: "Heavy-duty steel & alloy dies crafted with micrometer accuracy for stamping and injection."
+      },
+      {
+        title: "Spiral & Spherical Staircases",
+        category: "Architectural Metals",
+        image: "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=800&q=80",
+        desc: "Laser-cut structural steel curved staircases designed for safety and architectural elegance."
+      }
+    ];
+
+    // Marquee Keywords
+    const marqueeKeywords = [
+      "CCTV SURVEILLANCE", "FTTH FIBER NETWORKS", "3D PRINTING", "BIOMETRIC ACCESS", 
+      "SPIRAL STAIRCASES", "FIREWALL SETUP", "DIE MODELLING", "AUTO CALLING SYSTEMS", 
+      "KUKATPALLY HYDERABAD", "ENGINEER-LED INSTALLATIONS"
+    ];
+
+    // --- MAIN APP COMPONENT ---
+    function App() {
+      const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
+      const [formStatus, setFormStatus] = useState({ loading: false, success: false, error: null });
+      const [formData, setFormData] = useState({
+        name: '',
+        phone: '',
+        email: '',
+        service: 'CCTV Surveillance Installation',
+        message: ''
+      });
+
+      // Initialize Smooth Scroll & Lucide Icons
+      useEffect(() => {
+        const lenis = new Lenis({
+          duration: 1.2,
+          easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
+          smoothWheel: true,
+        });
+
+        function raf(time) {
+          lenis.raf(time);
+          requestAnimationFrame(raf);
+        }
+        requestAnimationFrame(raf);
+
+        if (window.lucide) {
+          window.lucide.createIcons();
+        }
+
+        return () => {
+          lenis.destroy();
+        };
+      }, []);
+
+      // Refresh Lucide icons on state change
+      useEffect(() => {
+        if (window.lucide) {
+          window.lucide.createIcons();
+        }
+      }, [isMobileMenuOpen]);
+
+      // Form submission handler
+      const handleSubmit = async (e) => {
+        e.preventDefault();
+        setFormStatus({ loading: true, success: false, error: null });
+
+        try {
+          // Send quote to backend DB API (Mock API fallback included)
+          const response = await fetch('/api/quotes', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(formData)
+          }).catch(() => {
+            // Log fallback when running in standalone preview environment without FastAPI backend
+            console.log("Mock saved to DB: ", formData);
+            return { ok: true };
+          });
+
+          // Generate direct pre-filled WhatsApp message
+          const whatsappMsg = `*New Quote Request - Wintech Website*\n\n` +
+            `*Name:* ${formData.name}\n` +
+            `*Phone:* ${formData.phone}\n` +
+            `*Email:* ${formData.email || 'N/A'}\n` +
+            `*Service Interested:* ${formData.service}\n` +
+            `*Project Details:* ${formData.message || 'No additional details provided.'}`;
+
+          setFormStatus({ loading: false, success: true, error: null });
+
+          // Redirect to WhatsApp with pre-filled message
+          setTimeout(() => {
+            window.open(createWhatsAppLink(whatsappMsg), '_blank');
+          }, 600);
+
+        } catch (err) {
+          console.error(err);
+          setFormStatus({ loading: false, success: false, error: "Something went wrong. Please try WhatsApp directly." });
+        }
+      };
+
+      return (
+        <div className="min-h-screen bg-brand-bg text-brand-light font-sans selection:bg-brand-primary">
+          
+          <!-- STICKY GLASS NAVIGATION -->
+          <nav className="fixed top-0 left-0 right-0 z-40 bg-brand-bg/80 backdrop-blur-md border-b border-brand-border/60 transition-all duration-300">
+            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+              
+              <!-- Logo + Monogram -->
+              <a href="#" className="flex items-center gap-3 group">
+                <div className="w-10 h-10 rounded-lg bg-gradient-to-br from-brand-primary to-brand-accent p-0.5 shadow-lg shadow-brand-primary/20 group-hover:scale-105 transition-transform">
+                  <div className="w-full h-full bg-brand-bg rounded-[7px] flex items-center justify-center">
+                    <svg className="w-6 h-6 text-brand-accent fill-current" viewBox="0 0 24 24">
+                      <path d="M2 4l3 12h3l3-8 3 8h3l3-12h-3.2l-1.3 7-2.8-7h-3.4l-2.8 7-1.3-7H2z" />
+                    </svg>
+                  </div>
+                </div>
+                <div className="flex flex-col">
+                  <span className="font-display font-bold text-xl tracking-tight text-white group-hover:text-brand-accent transition-colors">
+                    WINTECH
+                  </span>
+                  <span className="text-[10px] uppercase tracking-widest text-slate-400 font-semibold -mt-1">
+                    Technologies
+                  </span>
+                </div>
+              </a>
+
+              <!-- Desktop Nav Links -->
+              <div className="hidden md:flex items-center gap-8 font-medium text-sm text-slate-300">
+                <a href="#services" className="hover:text-brand-accent transition-colors">Services</a>
+                <a href="#about" className="hover:text-brand-accent transition-colors">About Us</a>
+                <a href="#fabrication" className="hover:text-brand-accent transition-colors">Fabrication</a>
+                <a href="#contact" className="hover:text-brand-accent transition-colors">Contact</a>
+              </div>
+
+              <!-- Desktop WhatsApp CTA -->
+              <div className="hidden md:flex items-center">
+                <a 
+                  href={createWhatsAppLink("Hi Wintech Team, I would like to get a quote for your services.")} 
+                  target="_blank" 
+                  rel="noopener noreferrer"
+                  className="px-5 py-2.5 rounded-lg bg-brand-primary hover:bg-blue-600 text-white font-medium text-sm transition-all duration-200 shadow-md shadow-brand-primary/25 flex items-center gap-2 hover:shadow-lg hover:shadow-brand-primary/40 active:scale-95"
+                >
+                  <i data-lucide="message-square" className="w-4 h-4"></i>
+                  <span>Get a Quote</span>
+                </a>
+              </div>
+
+              <!-- Mobile Hamburger Button -->
+              <button 
+                onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
+                className="md:hidden p-2 rounded-lg text-slate-300 hover:text-white hover:bg-brand-card focus:outline-none"
+                aria-label="Toggle Menu"
+              >
+                <i data-lucide={isMobileMenuOpen ? "x" : "menu"} className="w-6 h-6"></i>
+              </button>
+            </div>
+
+            <!-- Mobile Menu Dropdown -->
+            {isMobileMenuOpen && (
+              <motion.div 
+                initial={{ opacity: 0, height: 0 }}
+                animate={{ opacity: 1, height: 'auto' }}
+                exit={{ opacity: 0, height: 0 }}
+                className="md:hidden border-b border-brand-border bg-brand-bg/95 backdrop-blur-lg px-4 pt-2 pb-6 space-y-4"
+              >
+                <a 
+                  href="#services" 
+                  onClick={() => setIsMobileMenuOpen(false)}
+                  className="block px-3 py-2 rounded-md text-base font-medium text-slate-200 hover:bg-brand-card"
+                >
+                  Services
+                </a>
+                <a 
+                  href="#about" 
+                  onClick={() => setIsMobileMenuOpen(false)}
+                  className="block px-3 py-2 rounded-md text-base font-medium text-slate-200 hover:bg-brand-card"
+                >
+                  About Us
+                </a>
+                <a 
+                  href="#fabrication" 
+                  onClick={() => setIsMobileMenuOpen(false)}
+                  className="block px-3 py-2 rounded-md text-base font-medium text-slate-200 hover:bg-brand-card"
+                >
+                  Fabrication
+                </a>
+                <a 
+                  href="#contact" 
+                  onClick={() => setIsMobileMenuOpen(false)}
+                  className="block px-3 py-2 rounded-md text-base font-medium text-slate-200 hover:bg-brand-card"
+                >
+                  Contact
+                </a>
+                <a 
+                  href={createWhatsAppLink("Hi Wintech Team, I would like to get a quote.")}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="w-full mt-2 px-4 py-3 rounded-lg bg-brand-primary text-white font-medium text-center flex items-center justify-center gap-2"
+                >
+                  <i data-lucide="message-square" className="w-4 h-4"></i>
+                  <span>Get a Quote on WhatsApp</span>
+                </a>
+              </motion.div>
+            )}
+          </nav>
+
+          <!-- KINETIC HERO SECTION -->
+          <section className="relative pt-32 pb-20 md:pt-44 md:pb-32 overflow-hidden border-b border-brand-border/40">
+            <!-- Background Network Grid Image with Overlay -->
+            <div className="absolute inset-0 z-0 opacity-20 bg-cover bg-center" style={{ backgroundImage: `url('https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=2000&q=80')` }}></div>
+            <div className="absolute inset-0 bg-gradient-to-b from-brand-bg/60 via-brand-bg to-brand-bg z-0"></div>
+
+            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+              <div className="max-w-4xl">
+                
+                <!-- Tagline Badge -->
+                <motion.div 
+                  initial={{ opacity: 0, y: 20 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  transition={{ duration: 0.5 }}
+                  className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-brand-card border border-brand-border text-brand-accent text-xs font-semibold uppercase tracking-wider mb-6"
+                >
+                  <span className="w-2 h-2 rounded-full bg-brand-accent animate-ping"></span>
+                  Kukatpally, Hyderabad • Est. 2020
+                </motion.div>
+
+                <!-- Headline Reveal -->
+                <motion.h1 
+                  initial={{ opacity: 0, y: 30 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  transition={{ duration: 0.7, delay: 0.2 }}
+                  className="text-4xl sm:text-6xl lg:text-7xl font-display font-bold text-white tracking-tight leading-[1.1] mb-6"
+                >
+                  Security systems & fabrication — <span className="text-transparent bg-clip-text bg-gradient-to-r from-brand-primary via-brand-accent to-sky-200">engineered on-site.</span>
+                </motion.h1>
+
+                <!-- Subheadline -->
+                <motion.p 
+                  initial={{ opacity: 0, y: 30 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  transition={{ duration: 0.7, delay: 0.4 }}
+                  className="text-lg sm:text-xl text-slate-300 font-normal leading-relaxed mb-10 max-w-2xl"
+                >
+                  High-reliability CCTV surveillance, FTTH fiber networks, biometric security, and precision architectural staircase fabrication. Built and installed directly by qualified engineers.
+                </motion.p>
+
+                <!-- Hero Dual CTAs -->
+                <motion.div 
+                  initial={{ opacity: 0, y: 30 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  transition={{ duration: 0.7, delay: 0.6 }}
+                  className="flex flex-col sm:flex-row items-stretch sm:items-center gap-4"
+                >
+                  <a 
+                    href={createWhatsAppLink("Hi Wintech, I need a consultation for my site.")}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="px-8 py-4 rounded-xl bg-brand-primary hover:bg-blue-600 text-white font-semibold text-base transition-all duration-200 shadow-xl shadow-brand-primary/25 flex items-center justify-center gap-3 hover:scale-[1.02]"
+                  >
+                    <i data-lucide="message-circle" className="w-5 h-5"></i>
+                    <span>Connect on WhatsApp</span>
+                  </a>
+
+                  <a 
+                    href="#services" 
+                    className="px-8 py-4 rounded-xl bg-brand-card hover:bg-slate-800 text-slate-200 border border-brand-border font-semibold text-base transition-all duration-200 flex items-center justify-center gap-2 hover:text-white"
+                  >
+                    <span>Explore Solutions</span>
+                    <i data-lucide="arrow-down" className="w-4 h-4"></i>
+                  </a>
+                </motion.div>
+
+              </div>
+            </div>
+
+            <!-- Scroll Indicator -->
+            <div className="mt-16 flex justify-center">
+              <a href="#stats" className="text-slate-500 hover:text-brand-accent transition-colors flex flex-col items-center gap-2 text-xs uppercase tracking-widest">
+                <span>Scroll Down</span>
+                <i data-lucide="chevron-down" className="w-4 h-4 animate-bounce"></i>
+              </a>
+            </div>
+          </section>
+
+          <!-- STATS BAR -->
+          <section id="stats" className="py-12 bg-brand-card/40 border-b border-brand-border/60">
+            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+              <div className="grid grid-cols-1 md:grid-cols-3 gap-8 text-center divide-y md:divide-y-0 md:divide-x divide-brand-border/60">
+                <div className="pt-4 md:pt-0">
+                  <div className="font-display text-4xl sm:text-5xl font-bold text-white mb-2">6+</div>
+                  <div className="text-sm font-medium text-slate-400">Core Engineering Service Lines</div>
+                </div>
+                <div className="pt-4 md:pt-0">
+                  <div className="font-display text-4xl sm:text-5xl font-bold text-brand-accent mb-2">100%</div>
+                  <div className="text-sm font-medium text-slate-400">FTTH & CCTV Field Infrastructure Experts</div>
+                </div>
+                <div className="pt-4 md:pt-0">
+                  <div className="font-display text-4xl sm:text-5xl font-bold text-white mb-2">500072</div>
+                  <div className="text-sm font-medium text-slate-400">HQ Pin Code (Kukatpally, Telangana)</div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- SERVICES SECTION (ASYMMETRIC BENTO GRID) -->
+          <section id="services" className="py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div className="mb-16 text-center max-w-3xl mx-auto">
+              <h2 className="text-xs font-semibold uppercase tracking-widest text-brand-accent mb-3">Our Core Capabilities</h2>
+              <p className="font-display text-3xl sm:text-5xl font-bold text-white tracking-tight">
+                Engineered Solutions for Commercial & Residential Infrastructure
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+              {services.map((s) => (
+                <div 
+                  key={s.id} 
+                  className={`group relative bg-brand-card hover:bg-slate-800/80 border border-brand-border hover:border-brand-primary/50 rounded-2xl p-8 transition-all duration-300 hover:-translate-y-1 hover:shadow-2xl hover:shadow-brand-primary/10 flex flex-col justify-between cursor-pointer ${s.colSpan}`}
+                  onClick={() => window.open(createWhatsAppLink(`Hi Wintech, I am interested in: ${s.title}`), '_blank')}
+                >
+                  <div>
+                    <div className="flex items-center justify-between mb-6">
+                      <div className="w-12 h-12 rounded-xl bg-brand-bg border border-brand-border group-hover:border-brand-primary group-hover:bg-brand-primary/10 flex items-center justify-center text-slate-300 group-hover:text-brand-accent transition-colors">
+                        <i data-lucide={s.icon} className="w-6 h-6"></i>
+                      </div>
+                      <span className="font-display font-bold text-2xl text-slate-600 group-hover:text-brand-primary transition-colors">{s.id}</span>
+                    </div>
+
+                    <h3 className="font-display text-xl font-bold text-white mb-3 group-hover:text-brand-accent transition-colors">
+                      {s.title}
+                    </h3>
+                    <p className="text-slate-400 text-sm leading-relaxed mb-6">
+                      {s.desc}
+                    </p>
+                  </div>
+
+                  <div>
+                    <div className="flex flex-wrap gap-2 mb-6">
+                      {s.tags.map((tag, idx) => (
+                        <span key={idx} className="text-[11px] font-medium px-2.5 py-1 rounded-md bg-brand-bg text-slate-300 border border-brand-border">
+                          {tag}
+                        </span>
+                      ))}
+                    </div>
+
+                    <div className="flex items-center text-xs font-semibold text-brand-accent group-hover:text-white transition-colors gap-1">
+                      <span>Inquire via WhatsApp</span>
+                      <i data-lucide="arrow-right" className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform"></i>
+                    </div>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </section>
+
+          <!-- EDITORIAL MARQUEE RIBBON -->
+          <section className="py-6 bg-gradient-to-r from-brand-primary to-sky-500 overflow-hidden shadow-inner">
+            <div className="flex whitespace-nowrap animate-marquee">
+              {[...marqueeKeywords, ...marqueeKeywords].map((word, idx) => (
+                <div key={idx} className="flex items-center gap-8 mx-4 text-white font-display font-bold tracking-wider text-sm sm:text-base">
+                  <span>{word}</span>
+                  <span className="w-2 h-2 rounded-full bg-white/40"></span>
+                </div>
+              ))}
+            </div>
+          </section>
+
+          <!-- ABOUT MANIFESTO SECTION -->
+          <section id="about" className="py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 border-b border-brand-border/60">
+            <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+              
+              <!-- Left Column: Big Manifesto Statement -->
+              <div>
+                <span className="text-xs font-semibold uppercase tracking-widest text-brand-accent mb-3 block">Engineer Manifesto</span>
+                <blockquote className="font-display text-3xl sm:text-5xl font-bold text-white leading-tight tracking-tight mb-8">
+                  "Built by engineers who install what they design."
+                </blockquote>
+                
+                <p className="text-slate-300 text-base leading-relaxed mb-8">
+                  Founded in 2020 in Kukatpally, Wintech Technologies eliminates the gap between design blueprints and field execution. We don't outsource to third-party sub-contractors — our internal engineering leads oversee every camera mounting, fiber line splice, and structural weld.
+                </p>
+
+                <!-- 4 Numbered Points -->
+                <div className="space-y-6">
+                  <div className="flex items-start gap-4">
+                    <span className="font-display font-bold text-brand-accent text-lg">01</span>
+                    <div>
+                      <h4 className="text-white font-semibold text-base mb-1">Engineering-First Team</h4>
+                      <p className="text-slate-400 text-sm">Qualified technical staff managing high-voltage, optic networks, and precision steel setups.</p>
+                    </div>
+                  </div>
+
+                  <div className="flex items-start gap-4">
+                    <span className="font-display font-bold text-brand-accent text-lg">02</span>
+                    <div>
+                      <h4 className="text-white font-semibold text-base mb-1">One Vendor, Fewer Handoffs</h4>
+                      <p className="text-slate-400 text-sm">Consolidate surveillance, cabling, access control, and fabrication under a single accountable contract.</p>
+                    </div>
+                  </div>
+
+                  <div className="flex items-start gap-4">
+                    <span className="font-display font-bold text-brand-accent text-lg">03</span>
+                    <div>
+                      <h4 className="text-white font-semibold text-base mb-1">Documented Repeatable Work</h4>
+                      <p className="text-slate-400 text-sm">Clean rack cable routing, labelled fiber distribution units, and CAD-drawn fabrication blueprints.</p>
+                    </div>
+                  </div>
+
+                  <div className="flex items-start gap-4">
+                    <span className="font-display font-bold text-brand-accent text-lg">04</span>
+                    <div>
+                      <h4 className="text-white font-semibold text-base mb-1">Direct WhatsApp Support Line</h4>
+                      <p className="text-slate-400 text-sm">No ticket queues. Real-time direct line to site engineers for prompt maintenance response.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Right Column: Engineering Blueprint Visual -->
+              <div className="relative">
+                <div className="relative rounded-2xl overflow-hidden border border-brand-border bg-brand-card shadow-2xl">
+                  <img 
+                    src="https://images.unsplash.com/photo-1581092335397-9583fe92d232?auto=format&fit=crop&w=1000&q=80" 
+                    alt="Engineering Blueprint & Technical Work" 
+                    className="w-full h-[500px] object-cover opacity-80 hover:scale-105 transition-transform duration-700"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-brand-bg via-transparent to-transparent"></div>
+                  
+                  <!-- Badge Overlay -->
+                  <div className="absolute bottom-6 left-6 right-6 p-6 rounded-xl bg-brand-bg/90 backdrop-blur-md border border-brand-border flex items-center justify-between">
+                    <div>
+                      <span className="text-xs uppercase tracking-widest text-slate-400 font-medium block">Operations HQ</span>
+                      <span className="font-display font-bold text-white text-lg">Kukatpally, Telangana</span>
+                    </div>
+                    <div className="px-4 py-2 rounded-lg bg-brand-primary text-white font-display font-bold text-sm">
+                      Est. 2020
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </section>
+
+          <!-- FABRICATION SPOTLIGHT (3D PRINTING, DIE MODELLING, SPIRAL STAIRCASES) -->
+          <section id="fabrication" className="py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div className="mb-16">
+              <span className="text-xs font-semibold uppercase tracking-widest text-brand-accent mb-3 block">Specialized Manufacturing</span>
+              <h2 className="font-display text-3xl sm:text-5xl font-bold text-white tracking-tight">
+                Precision Fabrication Spotlight
+              </h2>
+            </div>
+
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+              {fabricationItems.map((item, idx) => (
+                <div key={idx} className="beam-card group">
+                  <div className="beam-card-inner p-6 flex flex-col justify-between">
+                    <div className="relative h-56 rounded-lg overflow-hidden mb-6">
+                      <img 
+                        src={item.image} 
+                        alt={item.title} 
+                        className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                      />
+                      <div className="absolute inset-0 bg-brand-bg/40"></div>
+                      <span className="absolute top-3 left-3 text-[10px] uppercase tracking-wider font-semibold px-2.5 py-1 rounded bg-brand-bg/80 text-brand-accent border border-brand-border backdrop-blur-sm">
+                        {item.category}
+                      </span>
+                    </div>
+
+                    <div>
+                      <h3 className="font-display text-xl font-bold text-white mb-2 group-hover:text-brand-accent transition-colors">
+                        {item.title}
+                      </h3>
+                      <p className="text-slate-400 text-sm leading-relaxed mb-6">
+                        {item.desc}
+                      </p>
+                    </div>
+
+                    <a 
+                      href={createWhatsAppLink(`Hi Wintech, I am interested in fabrication services for: ${item.title}`)}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="w-full py-2.5 rounded-lg bg-brand-bg hover:bg-brand-primary text-slate-300 hover:text-white font-medium text-xs text-center border border-brand-border transition-colors flex items-center justify-center gap-2"
+                    >
+                      <i data-lucide="compass" className="w-4 h-4"></i>
+                      <span>Request Specs & Pricing</span>
+                    </a>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </section>
+
+          <!-- CONTACT & QUOTE FORM SECTION -->
+          <section id="contact" className="py-24 bg-brand-card/30 border-t border-brand-border/60">
+            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+              <div className="grid grid-cols-1 lg:grid-cols-12 gap-12">
+                
+                <!-- Contact Info Cards -->
+                <div className="lg:col-span-5 space-y-8">
+                  <div>
+                    <span className="text-xs font-semibold uppercase tracking-widest text-brand-accent mb-3 block">Get In Touch</span>
+                    <h2 className="font-display text-3xl sm:text-4xl font-bold text-white tracking-tight mb-4">
+                      Let's Engineer Your Site Security & Metalwork
+                    </h2>
+                    <p className="text-slate-400 text-sm leading-relaxed">
+                      Submit your project details for a direct quote. Submissions save to our system and instantly open a direct pre-configured WhatsApp chat with our head engineer.
+                    </p>
+                  </div>
+
+                  <div className="space-y-4">
+                    <!-- Phone / WhatsApp Card -->
+                    <div className="p-5 rounded-xl bg-brand-card border border-brand-border flex items-start gap-4">
+                      <div className="p-3 rounded-lg bg-brand-primary/10 text-brand-accent">
+                        <i data-lucide="phone" className="w-5 h-5"></i>
+                      </div>
+                      <div>
+                        <div className="text-xs text-slate-400 font-medium">Direct Phone & WhatsApp</div>
+                        <a href="tel:+918142230678" className="text-white font-semibold hover:text-brand-accent transition-colors">
+                          +91 81422 30678
+                        </a>
+                      </div>
+                    </div>
+
+                    <!-- Address Card -->
+                    <div className="p-5 rounded-xl bg-brand-card border border-brand-border flex items-start gap-4">
+                      <div className="p-3 rounded-lg bg-brand-primary/10 text-brand-accent">
+                        <i data-lucide="map-pin" className="w-5 h-5"></i>
+                      </div>
+                      <div>
+                        <div className="text-xs text-slate-400 font-medium">Head Office Address</div>
+                        <p className="text-white font-semibold text-sm">
+                          Kukatpally, Hyderabad, Telangana — 500072, India
+                        </p>
+                      </div>
+                    </div>
+
+                    <!-- Hours Card -->
+                    <div className="p-5 rounded-xl bg-brand-card border border-brand-border flex items-start gap-4">
+                      <div className="p-3 rounded-lg bg-brand-primary/10 text-brand-accent">
+                        <i data-lucide="clock" className="w-5 h-5"></i>
+                      </div>
+                      <div>
+                        <div className="text-xs text-slate-400 font-medium">Business Hours</div>
+                        <p className="text-white font-semibold text-sm">
+                          Monday – Saturday: 10:00 AM – 7:00 PM IST
+                        </p>
+                      </div>
+                    </div>
+
+                    <!-- Instagram Card -->
+                    <a 
+                      href={INSTAGRAM_URL}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="p-5 rounded-xl bg-brand-card border border-brand-border flex items-center justify-between hover:border-brand-accent/50 transition-colors group"
+                    >
+                      <div className="flex items-center gap-4">
+                        <div className="p-3 rounded-lg bg-pink-500/10 text-pink-400">
+                          <i data-lucide="instagram" className="w-5 h-5"></i>
+                        </div>
+                        <div>
+                          <div className="text-xs text-slate-400 font-medium">Follow Our Work</div>
+                          <div className="text-white font-semibold text-sm">@wintechtechnologiespvtltd</div>
+                        </div>
+                      </div>
+                      <i data-lucide="external-link" className="w-4 h-4 text-slate-400 group-hover:text-white transition-colors"></i>
+                    </a>
+                  </div>
+                </div>
+
+                <!-- Quote Form Card -->
+                <div className="lg:col-span-7">
+                  <div className="p-8 rounded-2xl bg-brand-card border border-brand-border shadow-2xl">
+                    <h3 className="font-display text-2xl font-bold text-white mb-6">Request Technical Quote</h3>
+                    
+                    <form onSubmit={handleSubmit} className="space-y-6">
+                      <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                        <div>
+                          <label className="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">
+                            Full Name *
+                          </label>
+                          <input 
+                            type="text" 
+                            required
+                            placeholder="e.g. Rajesh Kumar"
+                            value={formData.name}
+                            onChange={(e) => setFormData({...formData, name: e.target.value})}
+                            className="w-full px-4 py-3 rounded-lg bg-brand-bg border border-brand-border text-white focus:outline-none focus:border-brand-primary transition-colors text-sm"
+                          />
+                        </div>
+
+                        <div>
+                          <label className="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">
+                            Phone Number *
+                          </label>
+                          <input 
+                            type="tel" 
+                            required
+                            placeholder="e.g. +91 98765 43210"
+                            value={formData.phone}
+                            onChange={(e) => setFormData({...formData, phone: e.target.value})}
+                            className="w-full px-4 py-3 rounded-lg bg-brand-bg border border-brand-border text-white focus:outline-none focus:border-brand-primary transition-colors text-sm"
+                          />
+                        </div>
+                      </div>
+
+                      <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                        <div>
+                          <label className="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">
+                            Email Address
+                          </label>
+                          <input 
+                            type="email" 
+                            placeholder="e.g. name@company.com"
+                            value={formData.email}
+                            onChange={(e) => setFormData({...formData, email: e.target.value})}
+                            className="w-full px-4 py-3 rounded-lg bg-brand-bg border border-brand-border text-white focus:outline-none focus:border-brand-primary transition-colors text-sm"
+                          />
+                        </div>
+
+                        <div>
+                          <label className="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">
+                            Required Service *
+                          </label>
+                          <select 
+                            value={formData.service}
+                            onChange={(e) => setFormData({...formData, service: e.target.value})}
+                            className="w-full px-4 py-3 rounded-lg bg-brand-bg border border-brand-border text-white focus:outline-none focus:border-brand-primary transition-colors text-sm"
+                          >
+                            <option value="CCTV Surveillance Installation">CCTV Surveillance Installation</option>
+                            <option value="Networking & Firewall Setup">Networking & Firewall Setup</option>
+                            <option value="Biometric Access Control">Biometric Access Control</option>
+                            <option value="FTTH Fiber Infrastructure">FTTH Fiber Infrastructure</option>
+                            <option value="3D Printing & Die Modelling">3D Printing & Die Modelling</option>
+                            <option value="Spiral & Architectural Fabrication">Spiral & Architectural Fabrication</option>
+                            <option value="Auto Calling & Ad Marketing Systems">Auto Calling & Ad Marketing</option>
+                          </select>
+                        </div>
+                      </div>
+
+                      <div>
+                        <label className="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">
+                          Project Details & Site Specs
+                        </label>
+                        <textarea 
+                          rows="4"
+                          placeholder="Describe location size, number of camera points, or fabrication measurements..."
+                          value={formData.message}
+                          onChange={(e) => setFormData({...formData, message: e.target.value})}
+                          className="w-full px-4 py-3 rounded-lg bg-brand-bg border border-brand-border text-white focus:outline-none focus:border-brand-primary transition-colors text-sm"
+                        ></textarea>
+                      </div>
+
+                      <button 
+                        type="submit"
+                        disabled={formStatus.loading}
+                        className="w-full py-4 rounded-xl bg-brand-primary hover:bg-blue-600 text-white font-semibold text-base transition-all duration-200 shadow-lg shadow-brand-primary/20 flex items-center justify-center gap-2"
+                      >
+                        {formStatus.loading ? (
+                          <span>Processing Quote...</span>
+                        ) : (
+                          <>
+                            <i data-lucide="send" className="w-4 h-4"></i>
+                            <span>Submit & Open WhatsApp Quote</span>
+                          </>
+                        )}
+                      </button>
+
+                      {formStatus.success && (
+                        <div className="p-4 rounded-lg bg-emerald-500/10 border border-emerald-500/20 text-emerald-400 text-xs text-center">
+                          Quote request generated! Opening WhatsApp chat...
+                        </div>
+                      )}
+
+                      {formStatus.error && (
+                        <div className="p-4 rounded-lg bg-rose-500/10 border border-rose-500/20 text-rose-400 text-xs text-center">
+                          {formStatus.error}
+                        </div>
+                      )}
+                    </form>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+          </section>
+
+          <!-- FOOTER -->
+          <footer className="bg-brand-bg border-t border-brand-border py-16">
+            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+              <div className="grid grid-cols-1 md:grid-cols-4 gap-10 mb-12">
+                
+                <!-- Col 1: Brand -->
+                <div className="md:col-span-1">
+                  <div className="flex items-center gap-3 mb-4">
+                    <div className="w-8 h-8 rounded-lg bg-gradient-to-br from-brand-primary to-brand-accent p-0.5">
+                      <div className="w-full h-full bg-brand-bg rounded-[6px] flex items-center justify-center">
+                        <svg className="w-4 h-4 text-brand-accent fill-current" viewBox="0 0 24 24">
+                          <path d="M2 4l3 12h3l3-8 3 8h3l3-12h-3.2l-1.3 7-2.8-7h-3.4l-2.8 7-1.3-7H2z" />
+                        </svg>
+                      </div>
+                    </div>
+                    <span className="font-display font-bold text-lg text-white">WINTECH</span>
+                  </div>
+                  <p className="text-slate-400 text-xs leading-relaxed mb-4">
+                    Engineer-led security surveillance, networking infrastructure, and architectural precision metal fabrication.
+                  </p>
+                  <a href={INSTAGRAM_URL} target="_blank" rel="noopener noreferrer" className="text-slate-400 hover:text-pink-400 transition-colors">
+                    <i data-lucide="instagram" className="w-5 h-5"></i>
+                  </a>
+                </div>
+
+                <!-- Col 2: Navigation -->
+                <div>
+                  <h4 className="text-white font-semibold text-sm mb-4 font-display">Navigation</h4>
+                  <ul className="space-y-2 text-xs text-slate-400">
+                    <li><a href="#services" className="hover:text-brand-accent transition-colors">Services Bento</a></li>
+                    <li><a href="#about" className="hover:text-brand-accent transition-colors">Engineer Manifesto</a></li>
+                    <li><a href="#fabrication" className="hover:text-brand-accent transition-colors">Fabrication Spotlight</a></li>
+                    <li><a href="#contact" className="hover:text-brand-accent transition-colors">Contact Us</a></li>
+                  </ul>
+                </div>
+
+                <!-- Col 3: Services List -->
+                <div>
+                  <h4 className="text-white font-semibold text-sm mb-4 font-display">Services</h4>
+                  <ul className="space-y-2 text-xs text-slate-400">
+                    <li>CCTV Surveillance</li>
+                    <li>FTTH Fiber Networks</li>
+                    <li>Biometric Access Control</li>
+                    <li>3D Printing & Die Modelling</li>
+                    <li>Spiral Staircase Fabrication</li>
+                  </ul>
+                </div>
+
+                <!-- Col 4: Location -->
+                <div>
+                  <h4 className="text-white font-semibold text-sm mb-4 font-display">Location & Hours</h4>
+                  <p className="text-xs text-slate-400 leading-relaxed mb-2">
+                    Kukatpally, Hyderabad, Telangana — 500072
+                  </p>
+                  <p className="text-xs text-slate-400 leading-relaxed">
+                    Mon - Sat: 10:00 AM - 7:00 PM IST
+                  </p>
+                </div>
+
+              </div>
+
+              <div className="pt-8 border-t border-brand-border/60 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-500 gap-4">
+                <div>
+                  © {new Date().getFullYear()} Wintech Technologies Pvt Ltd. All rights reserved.
+                </div>
+                <div>
+                  Designed & Engineered in Kukatpally, Hyderabad
+                </div>
+              </div>
+            </div>
+          </footer>
+
+          <!-- FLOATING PULSING WHATSAPP BUTTON -->
+          <a 
+            href={createWhatsAppLink("Hi Wintech Team, I have an urgent quote inquiry.")} 
+            target="_blank" 
+            rel="noopener noreferrer"
+            className="fixed bottom-6 right-6 z-50 w-14 h-14 rounded-full bg-emerald-500 hover:bg-emerald-600 text-white flex items-center justify-center shadow-2xl transition-transform hover:scale-110 active:scale-95 group"
+            aria-label="Direct WhatsApp Chat"
+          >
+            <!-- Pulsing Ping Ring -->
+            <span className="absolute inset-0 rounded-full bg-emerald-500 animate-ping-slow opacity-75"></span>
+            
+            <svg className="w-7 h-7 fill-current relative z-10" viewBox="0 0 24 24">
+              <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/>
+            </svg>
+          </a>
+
+        </div>
+      );
+    }
+
+    // Render App
+    const root = ReactDOM.createRoot(document.getElementById('root'));
+    root.render(<App />);
+  </script>
+</body>
+</html>
